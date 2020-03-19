@@ -1,7 +1,7 @@
 ### Documentation
 * Calibration
 * Template
-* HAL
+* [HAL](https://github.com/ghztomash/callisto-module/wiki/Hardware-Abstraction-Layer)
 * Pin-out
 * Examples
 ### Hardware
