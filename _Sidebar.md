@@ -1,4 +1,10 @@
-* Documentation
-  * Template
-  * HAL
-  * Examples
+### Documentation
+* Calibration
+* Template
+* HAL
+* Pin-out
+* Examples
+### Hardware
+* Build Guide
+* Bill of Materials
+* Schematics
