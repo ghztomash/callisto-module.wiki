@@ -3,7 +3,7 @@
 * [Template](https://github.com/ghztomash/callisto-module/wiki/Template)
 * [HAL](https://github.com/ghztomash/callisto-module/wiki/Hardware-Abstraction-Layer)
 * Pin-out
-* Starting a new project
+* [Star a new project](https://github.com/ghztomash/callisto-module/wiki/Starting-a-new-project)
 * Examples
 ### Hardware
 * Build Guide
