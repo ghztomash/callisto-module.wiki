@@ -62,11 +62,11 @@ float readPitch()
 ```
 
 ``` c
-void setPitchCVSource(int);
+void setPitchCVSource(int)
 ```
 
 ``` c
-void setPitchPotSource(int);
+void setPitchPotSource(int)
 ```
 
 ``` c
@@ -94,7 +94,7 @@ void setMode(int, int)
 ```
 
 ``` c
-void setAutoModeSwitch(bool);
+void setAutoModeSwitch(bool)
 ```
 
 ``` c
@@ -102,7 +102,7 @@ void setModeCallback(int, void (*)(int))
 ```
 
 ``` c
-void setButtonCallback(int, void (*)());
+void setButtonCallback(int, void (*)())
 ```
 
 ``` c
