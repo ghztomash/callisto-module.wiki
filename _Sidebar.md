@@ -4,8 +4,8 @@
 * [Start a new project](https://github.com/ghztomash/callisto-module/wiki/Starting-a-new-project)
 * [Examples]()
 * [Firmware](https://github.com/ghztomash/callisto-module/wiki/Firmware-Updates)
-  * [Drum Synth]
-  * [Poly Synth]
+  * [Drum Synth]()
+  * [Poly Synth]()
 ### Hardware
 * [Pin-out]()
 * [Build Guide](https://github.com/ghztomash/callisto-module/wiki/Build-Guide)
