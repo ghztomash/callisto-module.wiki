@@ -7,5 +7,5 @@
 * Examples
 ### Hardware
 * Build Guide
-* Bill of Materials
-* Schematics
+* [Bill of Materials](https://github.com/ghztomash/callisto-module/wiki/Bill-of-Materials)
+* [Schematics](https://github.com/ghztomash/callisto-module/wiki/Schematics)
