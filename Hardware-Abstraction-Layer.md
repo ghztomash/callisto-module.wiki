@@ -23,22 +23,22 @@ void updateLEDs()
 This function updates the LEDs to their new values. LEDs are either automatically updated from their current mode, or by manually calling `setLED()` or `setTrigLED`.
 
 ``` c
-int readADCRaw(int)
+int readADCRaw(int adcPin)
 ```
 This function returns the raw ADC value for a given ADC pin.
 
 ``` c
-int readCVRaw(int)
+int readCVRaw(int cvElement)
 ```
 This function returns the raw ADC value for a given CV input.
 
 ``` c
-float readCVNorm(int)
+float readCVNorm(int cvElement)
 ```
 This function returns the normalized ADC value for a given CV input from -1.0 to 1.0.
 
 ``` c
-float readCVVolt(int)
+float readCVVolt(int cvElement)
 ```
 This function returns the ADC value in volts for a given CV input.
 
@@ -48,17 +48,17 @@ float readCVPitch()
 This function returns the frequency value in Hz for a 1 V/Oct CV input.
 
 ``` c
-int readPotRaw(int)
+int readPotRaw(int potentiometerElement)
 ```
 This function returns the raw ADC value for a given potentiometer input.
 
 ``` c
-float readPotNorm(int)
+float readPotNorm(int potentiometerElement)
 ```
 This function returns the normalized ADC value for a given potentiometer input from 0.0 to 1.0.
 
 ``` c
-float readPotVolt(int)
+float readPotVolt(int potentiometerElement)
 ```
 This function returns the ADC value in volts for a given potentiometer input.
 
@@ -73,27 +73,27 @@ float readPitch()
 This function returns the summed frequency value in Hz for the pitch potentiometer and CV inputs.
 
 ``` c
-void setPitchCVSource(int)
+void setPitchCVSource(int cvElement)
 ```
 Set which CV input source will track 1 V/ Oct.
 
 ``` c
-void setPitchPotSource(int)
+void setPitchPotSource(int potentiometerElement)
 ```
 Set which potentiometer input source will track pitch input.
 
 ``` c
-void setLED(int, bool)
+void setLED(int led, bool state)
 ```
 Set given LED to a state.
 
 ``` c
-void setTrigLED(int)
+void setTrigLED(int value)
 ```
 Set trigger LED to a specific value.
 
 ``` c
-bool readButton(int)
+bool readButton(int button)
 ```
 Return the state of a given button.
 
@@ -103,27 +103,27 @@ bool readTrigger()
 Return the state of the trigger input.
 
 ``` c
-int getMode(int)
+int getMode(int mode)
 ```
 Get current value of the given mode.
 
 ``` c
-void setMode(int, int)
+void setMode(int mode, int value)
 ```
-Set the value of the given mode.
+Set the value of the given mode. Values from 0 to 2 are valid.
 
 ``` c
-void setAutoModeSwitch(bool)
+void setAutoModeSwitch(bool enable)
 ```
 Set the automatic mode switching function. Every time the mode button is pressed the LEDs and appropriate callbacks will be updated.
 
 ``` c
-void setModeCallback(int, void (*)(int))
+void setModeCallback(int mode, void (*)(int))
 ```
 Set callback function for the given mode. Function pointer must be of form `void (int mode)`.
 
 ``` c
-void setButtonCallback(int, void (*)())
+void setButtonCallback(int button, void (*)())
 ```
 Set callback function for the given button.
 
