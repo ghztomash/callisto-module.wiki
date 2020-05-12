@@ -2,7 +2,6 @@
 * [Calibration](https://github.com/ghztomash/callisto-module/wiki/Calibration)
 * [HAL](https://github.com/ghztomash/callisto-module/wiki/Hardware-Abstraction-Layer)
 * [Start a new project](https://github.com/ghztomash/callisto-module/wiki/Starting-a-new-project)
-* [Examples]()
 * [Firmware](https://github.com/ghztomash/callisto-module/wiki/Firmware-Updates)
   * [Drum Synth]()
   * [Poly Synth]()
