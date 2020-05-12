@@ -1,1 +1,1 @@
-Teensy hardware Pin-out
+![](https://raw.githubusercontent.com/ghztomash/callisto-module/master/docs/callisto-pinout.png)
