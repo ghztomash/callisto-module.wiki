@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/ghztomash/callisto-module/master/docs/callisto-drum.png)
