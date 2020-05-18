@@ -39,6 +39,7 @@
 |Quantity|Description|Manufacturer|PartNumber           |
 |--------|-----------|------------|---------------------|
 |1       | Female Headers| Preci-dip  | 801-87-036-10-001101|
+|1       | Male Headers| Amphenol  | 93992-436HLF |
 |2       | Button Caps| E-Switch   | 1RLGR               |
 |3       | Knobs     | Thonk      |                     |
 |1       | Power Cable| Thonk      |                     |
